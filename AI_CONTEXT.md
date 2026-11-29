@@ -1,5 +1,9 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — STEP 2 round 3 chapter drafting (2026-11-29)
+- [Revised chapter 2](docs/chapter-2-agent-oversight-draft-2026-11-29.md), [references](references/a2-chapter-2-references-2026-11-29.md), [audit](docs/agent-oversight-step02-round03-2026-11-29.md). Gemini draft reviewed and rewritten by ChatGPT; 11 sources used, 18 candidates retained. SRQ1 provisional, chapter 3 common methods, II=4, III=5. Citation format and original PDF storage pending. No new numerical run this turn; data provenance, scoring discrepancies and final analyses remain open.
+---
+
 ## CURRENT — STEP 2 round 2 (2026-11-29)
 - [Integrated report 005](docs/agent-oversight-step02-round02-2026-11-29.md), [joint exploratory script](analysis/agent-oversight/step02_joint.py), [literature ledger](references/literature-matrix.md), [protocol v1.1 supplement](docs/research-design.md). Lei (2026) official repository abstract: 61 participants, four tasks; full text/task reuse not verified. Schemmer RAIR/RSR not directly applicable; Zhou v3 checked. Zhang coauthors confirmed. Prior claim of novelty narrowed; A-2 maintained.
 - Joint task-grain pilot executed on 1488 trials. UP-UE 360, intervention recorded 137, strict classified 30 vs expanded 84. Sparse and task-concentrated; descriptive supplement only, no adjusted joint model. Data version/license and final analysis remain open. No new original PDF storage. Gemini next reviews research I synthesis, not repeated adoption debates.
