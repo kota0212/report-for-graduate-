@@ -1,6 +1,11 @@
 # AI Context / Machine-readable project index
 
 ## CURRENT — STEP 3 round 2 (2026-11-29)
+- [Report 008](docs/agent-oversight-step03-round02-2026-11-29.md), [chapter 3 draft](docs/chapter-3-a2-methods-draft-2026-11-29.md), [finalize script](analysis/agent-oversight/step03_finalize.py), [log provenance](analysis/agent-oversight/log-version-audit.md). Verified log Git blob identical; 7 CRLF + final LF explain eight bytes. Rerun audit/finalize identical outputs. 147 of 311 trials with windows have multiple windows; 57 changed first/last category. Event structure sample 24; no independent semantic labels. Six plan categories retained. Next draft chapters 4 and 5; no duplicate Gemini method review. License scope, full-input byte identity, classification uncertainty and final audit pending.
+
+---
+
+## CURRENT — STEP 3 round 2 (2026-11-29)
 - [Report 008](docs/agent-oversight-step03-round02-2026-11-29.md), [analysis code](analysis/agent-oversight/step03_finalize.py), [chapter 3 draft](docs/chapter-3-agent-oversight-draft-2026-11-29.md). 8-byte log discrepancy resolved via exact Git blob SHA, rerun stdout identical. 233 vs 235 remains authors' artifact discrepancy. 24 event-structure samples, 144 finish-before-intervention windows checked, 147/311 multiple-window tasks, 57 first-last category changes. Plan six-category and strict-accuracy sensitivity; no pooled incomplete-model headline. Primary data-version license, other file byte identity, CT_e, full validation and final chapters pending. Next Gemini assignment draft introduction, not another repeated methods review.
 ---
 

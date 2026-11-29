@@ -41,7 +41,7 @@ rng=random.Random(20261129)
 for p in [('finish','other'),('finish','invalid'),('other','invalid')]:
  for item in rng.sample(audit[p],min(8,len(audit[p]))):print(p,item)
 for label,tab in [('first',first),('last',last),('single',single)]:
- agg=co.defaultdict(lambda:[0,0,0])
+ agg=co.defaultdict(lambda:[0,0,0]);
  for (cat,e,trust,conf),n in tab.items():
   v=agg[cat,e];v[0]+=n;v[1]+=n*trust;v[2]+=n*conf
  print(label,'n,trust,highconfidence',sorted(agg.items()))
