@@ -1,5 +1,12 @@
 # Agent Instructions — Graduation Thesis Repository
 
+## 2026-11-29｜現行テーマ・協働体制（最優先のプロジェクト方針）
+
+本人は研究A-2（生成AIエージェントの人間監督、文献調査＋計画/実行段階の独自二次分析）を正式採用した。現行正本：[研究計画](docs/research-plan.md)、[研究方法](docs/research-design.md)、[タスク](docs/tasks.md)、[判断](docs/plan-review.md)、[AI共同研究ルール](docs/ai-collaboration-protocol-2026-11-29.md)。ChatGPTが主担当、Geminiは補助・独立査読。研究記録は話者別の要旨・全参照資料・採否・実行結果・限界・本人判断を残す。旧教育AI研究に関する下記RQ・章案等は歴史記録（提出・体裁・セキュリティ規則は継承）。独自実験なし。個別の指導教員への倫理確認は本人指示により必須タスクにしないが、正式な倫理承認を得たとは記録しない。データ利用条件・プライバシーの制約は維持。
+
+---
+
+
 対象：kota0212/report-for-graduate-。ChatGPT / Codex / その他のAIがこのRepositoryを扱う際のプロジェクト固有ルール。共通ルールは kota0212/-obsidian-vault の AI_RULES.md に従う（参照は各作業につき最初の一度、必要なものだけ追加参照）。
 
 ## 役割と正本

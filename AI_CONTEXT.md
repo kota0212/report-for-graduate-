@@ -1,5 +1,16 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — 2026-11-29 user-approved A-2 (supersedes all older research-status headings)
+
+- status: user_formally_adopted_A2; implementation_plan_v1.0; not supervisor-approved; final analyses and manuscript incomplete.
+- Canonical [research plan](docs/research-plan.md), [analysis protocol](docs/research-design.md), [tasks](docs/tasks.md), [decision record](docs/plan-review.md), [human overview](docs/overview.md).
+- Research I structured literature review; II plan-quality transitions and execution outcome; III observed execution intervention transitions, unclassifiable intervals and outcome. No new comparative experiment. No causal propagation or psychological detection claims. ChatGPT leads, Gemini assists.
+- [STEP 1 round 3](docs/agent-oversight-step01-round03-2026-11-29.md) and earlier reports document exploratory results. Original file version/8 bytes, 235/233 discrepancy, primary license scope, novelty, final analysis/CT_e still open. User explicitly removes individual supervisor confirmation from required actions. No claim of institutional approval.
+- Deadline 2026-12-20 23:59 JST; ~20,000 Japanese characters. Prior education AI thesis preserved, suspended. No automatic fallback. Next: A2-02 data provenance and A2-03 literature gap verification. All older CURRENT headings below are historical snapshots.
+
+---
+
+
 ## CURRENT: STEP 1 round 3 (2026-11-29)
 - [Integrated final feasibility evaluation](docs/agent-oversight-step01-round03-2026-11-29.md), [additional analysis code](analysis/agent-oversight/step01_round03.py). Both AIs recommend narrow A-2, user final choice pending. Plan-quality association remains in exploratory task/condition-adjusted models; all unknown blocks now have structural reason categories, not correctness labels; success vs failure trust comparison performed. Execution-stage adjusted association, original log version and 235/233 discrepancy, primary license scope and novelty unresolved.
 - User explicitly says individual supervisor confirmation on secondary-analysis ethics is not necessary; remove it from user requests and workflow gate. No claim of institutional approval/exemption. Preserve privacy and data-use restrictions. This supersedes earlier user-action requests, not historical records.
