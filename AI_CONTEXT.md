@@ -1,5 +1,9 @@
 # AI Context / Machine-readable project index
 
+## CURRENT: ChatGPT-led research round STEP 1 (2026-11-29)
+- [Collaboration protocol](docs/ai-collaboration-protocol-2026-11-29.md); [STEP 1 Gemini and ChatGPT integrated record](docs/agent-oversight-step01-round01-2026-11-29.md); [independent pilot script](analysis/agent-oversight/step01_log_pilot.py).
+- Recovered previous participant log attachment: 248 × 6 action keys, no missing keys/JSON parse errors, but public blob hash differs. Task6 exploratory transition and co-occurrence results only; original outcome reproduction pending. Gemini license evidence via metadata, RSD independently verified, primary data license scope and university ethics confirmation pending. Theme decision pending. ChatGPT leads; Gemini assists.
+
 ## CURRENT: Provisional AI-agent oversight pivot (2026-11-29)
 
 - status: user_approved_feasibility_trial_only; formal_theme_change_and_supervisor_approval_unconfirmed
