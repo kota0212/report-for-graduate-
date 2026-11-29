@@ -1,5 +1,8 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — A-2 draft 2
+- [Revised manuscript](docs/a2-draft2-manuscript-2026-11-29.md), [revision list](docs/a2-draft2-changes-2026-11-29.md), [audit](docs/a2-draft2-audit-2026-11-29.md). Word prepared and rendered; primary data-license and full input rerun remain pending. Corrected prior window-count arithmetic: report 003 sums to 528, report 007 task table sums to 537.
+
 ## CURRENT — integrated first-draft review #010 (2026-11-29)
 - [Integrated review and Work revision instructions](docs/a2-draft1-integrated-review-2026-11-29.md). Both AI reviews received. A-2 maintained; define exploratory H2/H3, improve methods, social significance, design candidates, layout. Data-version license remains unverified; 27/28 page rendering/version difference not resolved. Draft 2 and input rerun pending.
 ---
