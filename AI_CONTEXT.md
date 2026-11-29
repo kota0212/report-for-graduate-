@@ -1,5 +1,11 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — STEP 2 round 2 (2026-11-29)
+- [Integrated report 005](docs/agent-oversight-step02-round02-2026-11-29.md), [joint exploratory script](analysis/agent-oversight/step02_joint.py), [literature ledger](references/literature-matrix.md), [protocol v1.1 supplement](docs/research-design.md). Lei (2026) official repository abstract: 61 participants, four tasks; full text/task reuse not verified. Schemmer RAIR/RSR not directly applicable; Zhou v3 checked. Zhang coauthors confirmed. Prior claim of novelty narrowed; A-2 maintained.
+- Joint task-grain pilot executed on 1488 trials. UP-UE 360, intervention recorded 137, strict classified 30 vs expanded 84. Sparse and task-concentrated; descriptive supplement only, no adjusted joint model. Data version/license and final analysis remain open. No new original PDF storage. Gemini next reviews research I synthesis, not repeated adoption debates.
+
+---
+
 ## CURRENT — STEP 2 round 1 literature audit (2026-11-29)
 - User-adopted A-2 maintained. [STEP 2 audit](docs/agent-oversight-step02-round01-2026-11-29.md), [A2 literature ledger](references/literature-matrix.md). Gemini 13 candidates plus 5 priority additions; distinguish checked scope. Schemmer appropriate reliance and TU Delft near-neighbor require novelty check; four states not novel themselves. No full literature completion, no new numerical analysis or original PDF storage. A2-02 and A2-03 remain open.
 ---

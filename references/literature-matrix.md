@@ -1,5 +1,19 @@
 # 文献レビュー台帳（正本）
 
+## 2026-11-29｜STEP 2 round 2 近接研究の確認補足（現行18件、ID不変）
+[監査報告](../docs/agent-oversight-step02-round02-2026-11-29.md)を参照。以下の差分が前回の確認状況に優先する。
+|ID|書誌・確認範囲の更新|判定・用途|
+|---|---|---|
+|A2-L14|Schemmer, Kühl, Benz, Bartos & Satzger (2023), IUI 2023. [arXiv本文関連節](https://arxiv.org/abs/2302.02187) §3–4, §6.2–6.3 Table3。Gemini v3全文、ChatGPT関連節確認|採用・理論。RAIR/RSRを直接適用しない|
+|A2-L15|Geminiは抄録、ChatGPT前回Springer関連本文確認|採用・制御方式の理論。実証とは区別|
+|A2-L16|Zhou, Roy, Gupta, Weitekamp & MacLellan (2026), CHI 2026. [arXiv v3](https://arxiv.org/html/2510.05307) §5.1–5.2, §7.1。Gemini v4全文、ChatGPT v3関連節・出版社検索書誌。v4取得不可|限定採用。時間最小化・正しい状態確認の前提。成果精度への一般化不可|
+|A2-L17|Zhang, Y., Hiekata, K., & Nakashima, T. (2026). [著者ページ](https://www.yichuanzhang.net/research/human-ai-collaboration-forecasting)・出版社検索抜粋。全文未確認|保留（概念的参考）。数値の確定引用不可|
+|A2-L18|Lei, Z. (2026). Risk-aware Human Oversight in LLM-based Plan-then-execute Agentic Workflows. TU Delft修士論文、2026-08-12卒業、61人・4模擬日常課題。[公式書誌・抄録](https://resolver.tudelft.nl/uuid:100db6f9-c71a-4d29-add7-0e2fcadca828)を大学リポジトリ検索結果で確認。PDF本文取得不可、個別課題不明、再配布制限、ライセンス情報なし|最接近研究として抄録範囲で限定採用。新規UI比較であり、本研究はHe公開ログの二次分析。全文未確認につき分析の重複可能性は留保|
+|A2-L04|Gemini v4全文と報告、ChatGPT前回確認範囲維持|採用候補、Best Paper未確認|
+原本Drive保存未実施。A2-L18は再配布制限のため公開共有フォルダへの追加を行わない。
+
+---
+
 ## 2026-11-29｜研究A-2 文献台帳（現行、候補18件）
 
 Gemini STEP-02-GEMINI-01の13件をA2-L01〜13、ChatGPTの追加重点候補5件をA2-L14〜18として旧教育文献IDから分離。これは候補の登録であり全件本文確認・採用ではない。Geminiの確認範囲は[研究Ⅰ監査](../docs/agent-oversight-step02-round01-2026-11-29.md)に記録。以下の確認範囲はChatGPTの今回の確認。原本のDrive保存は全件未実施（利用許諾・共有権限を確認してから実行）。旧教育AI研究の台帳は下記に保持。
