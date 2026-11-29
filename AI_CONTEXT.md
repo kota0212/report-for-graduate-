@@ -1,5 +1,9 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — STEP 3 round 2 (2026-11-29)
+- [Report 008](docs/agent-oversight-step03-round02-2026-11-29.md), [analysis code](analysis/agent-oversight/step03_finalize.py), [chapter 3 draft](docs/chapter-3-agent-oversight-draft-2026-11-29.md). 8-byte log discrepancy resolved via exact Git blob SHA, rerun stdout identical. 233 vs 235 remains authors' artifact discrepancy. 24 event-structure samples, 144 finish-before-intervention windows checked, 147/311 multiple-window tasks, 57 first-last category changes. Plan six-category and strict-accuracy sensitivity; no pooled incomplete-model headline. Primary data-version license, other file byte identity, CT_e, full validation and final chapters pending. Next Gemini assignment draft introduction, not another repeated methods review.
+---
+
 ## CURRENT — STEP 3 round 1 (2026-11-29)
 - [Report 007](docs/agent-oversight-step03-round01-2026-11-29.md), [audit script](analysis/agent-oversight/step03_audit.py). Original authors' stored failure notebook output 233, all task counts agree; manuscript 235 discrepant. 8-byte provenance and primary license still open. Model RD and observed common-support standardization diverge in initial-incomplete stratum; prioritize observed strata. 171 unknown intervals split finish/invalid, 62 tool changes audited. Endpoint membership sensitivity and task trust/outcome tables executed; final classification validation/cluster CI/CT_e pending. A-2 maintained.
 ---
