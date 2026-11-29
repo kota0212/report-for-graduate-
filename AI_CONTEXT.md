@@ -1,5 +1,13 @@
 # AI Context / Machine-readable project index
 
+## CURRENT: Provisional AI-agent oversight pivot (2026-11-29)
+
+- status: user_approved_feasibility_trial_only; formal_theme_change_and_supervisor_approval_unconfirmed
+- Read [研究Aへの暫定転換・引継ぎ](docs/agent-oversight-pivot-2026-11-29.md) first for the current task, before relying on older education research snapshots below.
+- User decision: prioritize the agent oversight research feasibility check on 2026-11-29 JST; if infeasible, resume the original secondary-education thesis on 2026-11-30. Preserve original draft and research plan. The agent-study A label differs from the older education-study Option A.
+- Data: public CHI 2025 study; plan-quality/trust preliminary counts available; detailed execution data supplied in chat, reproducibility and data-use conditions still need independent confirmation. Do not publish raw logs or treat reported execution results as verified until code is rerun.
+- Deadline: 2026-12-20 23:59 JST. No automatic final theme switch.
+
 ## CURRENT: User-confirmed population scope (2026-11-05)
 
 - scope_status: user_confirmed; supervisor_approval_unverified
