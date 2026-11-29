@@ -1,5 +1,9 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — draft 2 independent review #011
+- [ChatGPT review #011](docs/a2-draft2-chatgpt-review-2026-11-29.md), [recheck script](analysis/agent-oversight/review_draft2_windows.mjs). Attached DOCX hash matches Work audit; 34-page display; major revisions implemented. Direct public log recheck confirms task 5 unknown 16, full 528 windows and success counts. New strict 58/17/27/3/423, 105 classified; all strict E-C in task 6. Primary data license, auxiliary full-input rerun and final formatting remain pending; draft 2 Gemini review pending.
+---
+
 ## CURRENT — A-2 draft 2
 - [Revised manuscript](docs/a2-draft2-manuscript-2026-11-29.md), [revision list](docs/a2-draft2-changes-2026-11-29.md), [audit](docs/a2-draft2-audit-2026-11-29.md). Word prepared and rendered; primary data-license and full input rerun remain pending. Corrected prior window-count arithmetic: report 003 sums to 528, report 007 task table sums to 537.
 
