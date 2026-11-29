@@ -1,5 +1,9 @@
 # AI Context / Machine-readable project index
 
+## CURRENT: STEP 1 round 3 (2026-11-29)
+- [Integrated final feasibility evaluation](docs/agent-oversight-step01-round03-2026-11-29.md), [additional analysis code](analysis/agent-oversight/step01_round03.py). Both AIs recommend narrow A-2, user final choice pending. Plan-quality association remains in exploratory task/condition-adjusted models; all unknown blocks now have structural reason categories, not correctness labels; success vs failure trust comparison performed. Execution-stage adjusted association, original log version and 235/233 discrepancy, primary license scope and novelty unresolved.
+- User explicitly says individual supervisor confirmation on secondary-analysis ethics is not necessary; remove it from user requests and workflow gate. No claim of institutional approval/exemption. Preserve privacy and data-use restrictions. This supersedes earlier user-action requests, not historical records.
+
 ## CURRENT: ChatGPT-led STEP 1 round 2 (2026-11-29)
 - [Round 2 integrated report and results](docs/agent-oversight-step01-round02-2026-11-29.md), [reproduction/analysis script](analysis/agent-oversight/step01_round02.py).
 - Original Table 3 plan-quality and Table 4 rounded scores reproduced from 1488 joined tasks; Table 5 group means reproduced. 233 vs published 235 complete-plan failures and log version discrepancy unresolved. Exploratory state classification 4177/4979 observed intervals after sensitivity alignment, 802 unknown, not causal. Task-level trust/confidence joined. A-2 narrow scope conditional candidate, full A not recommended, user decision pending. Ethics and license scope still pending.
