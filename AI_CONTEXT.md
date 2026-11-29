@@ -1,5 +1,9 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — STEP 2 round 1 literature audit (2026-11-29)
+- User-adopted A-2 maintained. [STEP 2 audit](docs/agent-oversight-step02-round01-2026-11-29.md), [A2 literature ledger](references/literature-matrix.md). Gemini 13 candidates plus 5 priority additions; distinguish checked scope. Schemmer appropriate reliance and TU Delft near-neighbor require novelty check; four states not novel themselves. No full literature completion, no new numerical analysis or original PDF storage. A2-02 and A2-03 remain open.
+---
+
 ## CURRENT — 2026-11-29 user-approved A-2 (supersedes all older research-status headings)
 
 - status: user_formally_adopted_A2; implementation_plan_v1.0; not supervisor-approved; final analyses and manuscript incomplete.

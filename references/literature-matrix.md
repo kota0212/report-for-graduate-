@@ -1,5 +1,33 @@
 # 文献レビュー台帳（正本）
 
+## 2026-11-29｜研究A-2 文献台帳（現行、候補18件）
+
+Gemini STEP-02-GEMINI-01の13件をA2-L01〜13、ChatGPTの追加重点候補5件をA2-L14〜18として旧教育文献IDから分離。これは候補の登録であり全件本文確認・採用ではない。Geminiの確認範囲は[研究Ⅰ監査](../docs/agent-oversight-step02-round01-2026-11-29.md)に記録。以下の確認範囲はChatGPTの今回の確認。原本のDrive保存は全件未実施（利用許諾・共有権限を確認してから実行）。旧教育AI研究の台帳は下記に保持。
+|ID|Gemini ID|資料|URL / DOI|出版状況|ChatGPT確認範囲|用途・限界|関連度|信頼性の判断根拠|判定|
+|---|---|---|---|---|---|---|---|---|---|
+|A2-L01|L01|He, Demartini & Gadiraju (2025), Plan-Then-Execute|[原典](https://arxiv.org/html/2502.01390v1) / 10.1145/3706598.3713218|CHI 2025|本文|§5.2.2–5.3.3、Table 4–8。品質低下除外比較と品質・信頼・成果の相関は既出。235/717失敗記載確認。|高|中核（当該実験の範囲）|採用|
+|A2-L02|L02|Sterz et al. (2024), On the Quest for Effectiveness in Human Oversight|[原典](https://arxiv.org/html/2404.04059v2) / 10.1145/3630106.3659051|FAccT 2024（Gemini報告）|本文§3.1|介入権限・認識的アクセス・自己制御・適切な意図の4条件。理論整理であり介入実験ではない。|高|理論|採用|
+|A2-L03|L03|Epperson et al. (2025), Interactive Debugging and Steering of Multi-Agent AI Systems|[原典](https://arxiv.org/html/2503.02068) / 10.1145/3706598.3713581|CHI 2025（Gemini報告）|HTML取得、概要・§6導入|開発者5人インタビュー、14人の利用者研究。過去メッセージ編集・リセット。実世界の副作用の巻戻しを実証したとはしない。|中|実証・限定|採用候補|
+|A2-L04|L04|Feng et al. (2026), Cocoa: Co-Planning and Co-Execution with AI Agents|[原典](https://arxiv.org/html/2412.10999) / 10.1145/3772318.3791673|CHI 2026（大学書誌確認）|HTML取得、§4–6関連箇所|16人ラボ研究、計画・実行の反復。使いやすさ差は非有意。安全性・精度改善の証明ではない。Best Paper表記は未確認。|高|実証・限定|採用候補|
+|A2-L05|L05|Mou et al. (2026), ToolSafe|[原典](https://aclanthology.org/2026.findings-acl.1850/) / 10.18653/v1/2026.findings-acl.1850|ACL Findings 2026（出版元確認）|抄録・書誌|攻撃下の有害ツール呼出し平均65%減。人間監督の効果ではない。本文未精査。|中|抄録のみ|保留|
+|A2-L06|L06|Chen et al. (2026), Comparing Human Oversight Strategies for Computer-Use Agents|[原典](https://arxiv.org/html/2604.04918v2) / 10.48550/arXiv.2604.04918|プレプリント（報告）|v2取得失敗|Geminiは§5.2・Table3–4と29/138を報告。今回独立本文確認不可。|高|未確認|保留|
+|A2-L07|L07|Grunde-McLaughlin et al. (2026), Overseeing Agents Without Constant Oversight|[原典](https://arxiv.org/html/2602.16844v1) / 10.48550/arXiv.2602.16844|プレプリント|本文§5.3.2・Table3|正誤判断の改善小(g=.18)、誤りを正しいと判定したケースの確信度差g=.85、CI [.01,1.88]。過信の因果一般化不可。|高|探索的実証|採用（限定）|
+|A2-L08|L08|Mitchell, Ghosh & Passi (2026), AI Agents Push Humans Out of the Loop|[原典](https://arxiv.org/html/2608.23642v3) / 10.48550/arXiv.2608.23642|プレプリント／position paper（報告）|取得失敗|Gemini報告の承認疲労・スキル低下は理論的論点。今回未確認。|高|未確認|保留|
+|A2-L09|L09|Xia et al. (2026), Uncertainty Propagation in LLM-Based Systems|[原典](https://arxiv.org/html/2604.23505v1) / 10.48550/arXiv.2604.23505|プレプリント|HTML目次・枠組み|不確実性伝播と実行正誤遷移は異なる概念。P3の空白主張の詳細は保留。|中|理論・部分|保留|
+|A2-L10|L10|Sun et al. (2026), TRIAD|[原典](https://arxiv.org/html/2606.05805v1) / 10.48550/arXiv.2606.05805|プレプリント（報告）|404|Gemini報告のASR/TSR数値は独立未確認。|中|未確認|保留|
+|A2-L11|L11|Dantas et al. (2026), Toward Safe LLM Agents|[原典](https://arxiv.org/abs/2608.14590) / 10.48550/arXiv.2608.14590|プレプリント（報告）|取得失敗|38研究・65.37%等の数値は今回未確認。査読中という状態も未確認。|中|未確認|保留|
+|A2-L12|L12|Mozannar et al. (2025), Magentic-UI|[原典](https://arxiv.org/html/2507.22358v1) / 10.48550/arXiv.2507.22358|技術報告|HTML目次・§3–4概要|共同計画・協調実行・中断・最終検証の設計。実証効果は未精査。|高|設計・部分|保留|
+|A2-L13|L13|EU Regulation 2024/1689 Article 14|[原典](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14) / CELEX 32024R1689|法令|欧州委員会公式ページ・EUR-Lex検索結果|高リスクAIシステムに対象限定。一般のAIエージェントすべてへの義務ではない。Sterzの法案分析と成立法を区別。|背景|公的規範|採用（背景）|
+|A2-L14|追加|Schemmer et al. (2023), Appropriate Reliance on AI Advice|[原典](https://doi.org/10.1145/3581641.3584066) / 10.1145/3581641.3584066|IUI 2023（大学・ACM書誌）|抄録|正しいAI助言の受容・誤助言の拒否という既存概念。4分類自体は新規性にしない。|高|抄録のみ|優先精査|
+|A2-L15|追加|Nguyen, Nguyen, O’Sullivan & Nguyen (2026), On Controllability in Agentic AI: A Survey|[原典](https://link.springer.com/article/10.1007/s11023-026-09783-y) / 10.1007/s11023-026-09783-y|Minds and Machines 36,29（受理・公開日確認）|本文§3.4–3.5・結論・書誌|制約・ガードレール、適応制御、AI監督、人間監督を比較。人間監督の存在と有効性を区別。|高|査読レビュー|採用|
+|A2-L16|追加|Zhou et al. (2026), When Should Users Check? Modeling Confirmation Frequency in Multi-Step Agentic AI Tasks|[原典](https://doi.org/10.1145/3772318.3790655) / 10.1145/3772318.3790655|CHI 2026（ACM検索書誌）|検索抜粋、DOI取得403|確認・診断・修正・再実行、確認頻度と回復負担。本文要精査。|高|抄録・抜粋|優先精査|
+|A2-L17|追加|Calibrated Intervention in Human–AI Collaborative Forecasting (2026)|[原典](https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2685232) / 10.1080/10447318.2026.2685232|雑誌論文候補|検索抜粋、DOI取得403|修正方向・強度と成果の関係。非エージェント予測課題。著者・本文未照合。|高|抜粋のみ|優先精査|
+|A2-L18|追加|Risk-aware Human Oversight in LLM-based Plan-then-execute Agentic Workflows|[原典](https://repository.tudelft.nl/record/uuid%3A100db6f9-c71a-4d29-add7-0e2fcadca828) / TU Delft repository UUID 100db6f9-c71a-4d29-add7-0e2fcadca828|学位論文候補（査読論文でない）|リポジトリ検索抜粋、本文取得失敗|PLAN/ACTION/OUTPUT監督、適切な依存・修正と成果を扱う近接研究。著者・提出日・実験と指標の全文照合を優先。|非常に高|抜粋のみ|最優先精査|
+
+検索・除外・主張の修正：[監査記録](../docs/agent-oversight-step02-round01-2026-11-29.md)。候補段階の書誌は出版社版・DOI・著者を確認して確定する。原本確認前の数値を本文の確定根拠としない。
+
+---
+
 ## 査読後監査の現行補足（2026-10-16）
 
 登録24件／A20・B3・C1を維持。代表分析区分はM1=2、M2=4、Q=4、I=6、B=7、X=1（24件）。**L-009別題作文、L-029知識を手続分離S1としてM2補助比較へ**。両文献の支援中／SRL成果は別行でQにも使用。AI禁止明文がないことだけで成果を分析対象外としないが、外部AI全面禁止も推定で断定しない。C-001 Kreijkesは別枠M2候補、既にDrive `main.pdf` に存在。正式登録・M1拡張は未確定。[査読後の初回原典監査](gemini-source-audit-2026-10-16.md)にページ、数値、分類理由、未確認事項と参考文献26項目の照合を記録。以下の旧件数・確認状態は日付別履歴。
