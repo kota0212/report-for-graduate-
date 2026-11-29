@@ -1,5 +1,10 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — 2026-11-29 integrated draft 1 independent review
+- [ChatGPT review #009](docs/a2-draft1-chatgpt-review-2026-11-29.md): all seven chapters reviewed; A-2 maintained, major revisions to hypotheses, task descriptions/risk confounding, classification definitions, provenance/9-window discrepancy, citation scope, concrete design candidates. Gemini integrated-draft review pending; no revised DOCX or new analysis yet.
+
+---
+
 ## CURRENT — STEP 3 round 2 (2026-11-29)
 - [Report 008](docs/agent-oversight-step03-round02-2026-11-29.md), [chapter 3 draft](docs/chapter-3-a2-methods-draft-2026-11-29.md), [finalize script](analysis/agent-oversight/step03_finalize.py), [log provenance](analysis/agent-oversight/log-version-audit.md). Verified log Git blob identical; 7 CRLF + final LF explain eight bytes. Rerun audit/finalize identical outputs. 147 of 311 trials with windows have multiple windows; 57 changed first/last category. Event structure sample 24; no independent semantic labels. Six plan categories retained. Next draft chapters 4 and 5; no duplicate Gemini method review. License scope, full-input byte identity, classification uncertainty and final audit pending.
 
