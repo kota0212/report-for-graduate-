@@ -1,5 +1,9 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — STEP 3 round 1 (2026-11-29)
+- [Report 007](docs/agent-oversight-step03-round01-2026-11-29.md), [audit script](analysis/agent-oversight/step03_audit.py). Original authors' stored failure notebook output 233, all task counts agree; manuscript 235 discrepant. 8-byte provenance and primary license still open. Model RD and observed common-support standardization diverge in initial-incomplete stratum; prioritize observed strata. 171 unknown intervals split finish/invalid, 62 tool changes audited. Endpoint membership sensitivity and task trust/outcome tables executed; final classification validation/cluster CI/CT_e pending. A-2 maintained.
+---
+
 ## CURRENT — STEP 2 round 3 chapter drafting (2026-11-29)
 - [Revised chapter 2](docs/chapter-2-agent-oversight-draft-2026-11-29.md), [references](references/a2-chapter-2-references-2026-11-29.md), [audit](docs/agent-oversight-step02-round03-2026-11-29.md). Gemini draft reviewed and rewritten by ChatGPT; 11 sources used, 18 candidates retained. SRQ1 provisional, chapter 3 common methods, II=4, III=5. Citation format and original PDF storage pending. No new numerical run this turn; data provenance, scoring discrepancies and final analyses remain open.
 ---
