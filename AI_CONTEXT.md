@@ -1,5 +1,9 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — integrated first-draft review #010 (2026-11-29)
+- [Integrated review and Work revision instructions](docs/a2-draft1-integrated-review-2026-11-29.md). Both AI reviews received. A-2 maintained; define exploratory H2/H3, improve methods, social significance, design candidates, layout. Data-version license remains unverified; 27/28 page rendering/version difference not resolved. Draft 2 and input rerun pending.
+---
+
 ## CURRENT — 2026-11-29 integrated draft 1 independent review
 - [ChatGPT review #009](docs/a2-draft1-chatgpt-review-2026-11-29.md): all seven chapters reviewed; A-2 maintained, major revisions to hypotheses, task descriptions/risk confounding, classification definitions, provenance/9-window discrepancy, citation scope, concrete design candidates. Gemini integrated-draft review pending; no revised DOCX or new analysis yet.
 
