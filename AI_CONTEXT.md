@@ -1,5 +1,9 @@
 # AI Context / Machine-readable project index
 
+## CURRENT: ChatGPT-led STEP 1 round 2 (2026-11-29)
+- [Round 2 integrated report and results](docs/agent-oversight-step01-round02-2026-11-29.md), [reproduction/analysis script](analysis/agent-oversight/step01_round02.py).
+- Original Table 3 plan-quality and Table 4 rounded scores reproduced from 1488 joined tasks; Table 5 group means reproduced. 233 vs published 235 complete-plan failures and log version discrepancy unresolved. Exploratory state classification 4177/4979 observed intervals after sensitivity alignment, 802 unknown, not causal. Task-level trust/confidence joined. A-2 narrow scope conditional candidate, full A not recommended, user decision pending. Ethics and license scope still pending.
+
 ## CURRENT: ChatGPT-led research round STEP 1 (2026-11-29)
 - [Collaboration protocol](docs/ai-collaboration-protocol-2026-11-29.md); [STEP 1 Gemini and ChatGPT integrated record](docs/agent-oversight-step01-round01-2026-11-29.md); [independent pilot script](analysis/agent-oversight/step01_log_pilot.py).
 - Recovered previous participant log attachment: 248 × 6 action keys, no missing keys/JSON parse errors, but public blob hash differs. Task6 exploratory transition and co-occurrence results only; original outcome reproduction pending. Gemini license evidence via metadata, RSD independently verified, primary data license scope and university ethics confirmation pending. Theme decision pending. ChatGPT leads; Gemini assists.
