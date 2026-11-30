@@ -1,5 +1,10 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — integrated draft 2 reviews and draft 3 candidate #014 (2026-11-30)
+- [Report 014](docs/a2-draft3-integrated-review-2026-11-30.md): Gemini draft 2 review received and integrated with ChatGPT 011–013; candidate DOCX delivered privately. Maintained A-2 RQ and 3 SRQs / 7 chapters; replaced post-hoc H2/H3 labels with exploratory analytical propositions (working decision, no supervisor approval). Full-window strict sensitivity and original definitions reflected, table/figure cleanup and practical implications. Primary data-version license, existing CLI full rerun, citation appendix and final Mac layout remain open. No final submission.
+
+---
+
 ## CURRENT — independent regression verification #013 (2026-11-30)
 - [Report 013](docs/a2-draft3-regression-audit-2026-11-30.md): public inputs, 1488 unique trials / ACC_e successes 778. Independently implemented additive logistic regression, cluster sandwich/delta CI and direct standardization in JavaScript; draft chapter 4 estimates agree to reported precision. Existing Python/Node CLI, exact all-input bytes, primary data-version license, Gemini review and final manuscript pending. Provisional draft 3 from report 012 unchanged.
 
