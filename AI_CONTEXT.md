@@ -1,5 +1,10 @@
 # AI Context / Machine-readable project index
 
+## CURRENT — independent regression verification #013 (2026-11-30)
+- [Report 013](docs/a2-draft3-regression-audit-2026-11-30.md): public inputs, 1488 unique trials / ACC_e successes 778. Independently implemented additive logistic regression, cluster sandwich/delta CI and direct standardization in JavaScript; draft chapter 4 estimates agree to reported precision. Existing Python/Node CLI, exact all-input bytes, primary data-version license, Gemini review and final manuscript pending. Provisional draft 3 from report 012 unchanged.
+
+---
+
 ## CURRENT — draft 2 independent review #011
 - [ChatGPT review #011](docs/a2-draft2-chatgpt-review-2026-11-29.md), [recheck script](analysis/agent-oversight/review_draft2_windows.mjs). Attached DOCX hash matches Work audit; 34-page display; major revisions implemented. Direct public log recheck confirms task 5 unknown 16, full 528 windows and success counts. New strict 58/17/27/3/423, 105 classified; all strict E-C in task 6. Primary data license, auxiliary full-input rerun and final formatting remain pending; draft 2 Gemini review pending.
 ---
