@@ -1,5 +1,6 @@
 # 卒業論文プロジェクト
 
+**現行 A-2 の引継ぎ：[12/2の卒論の状況・第3稿の修正案](docs/thesis-status-2026-12-02.md)**。第4回ゼミ資料の構成、既存分析、政策提案の未確定論点をまとめた。以下の教育AI研究「最新」表記は当時の履歴。
 **Step 8（2026-10-16）**：[第2章・理論的枠組み](docs/chapter-2-theoretical-framework-draft-2026-10-16.md)と[第3章・先行研究](docs/chapter-3-literature-review-draft-2026-10-16.md)の新しい本文草稿を作成。既存の[第5章](docs/chapter-5-comparative-analysis-draft-2026-10-16.md)・[第6章](docs/chapter-6-design-requirements-draft-2026-10-16.md)・[第7章](docs/chapter-7-conclusion-draft-2026-10-16.md)との接続を整理した。案AはAIなし成果が主、SRL補助。M1は中等直接2研究（L-001/027）で変化なし。**第4章はローカル草稿のみ、Word全文統合と引用文献の最終確認は未完了。** 詳細は[タスク管理](docs/tasks.md)と[監査レポート](docs/step7-cross-chapter-audit-2026-10-16.md)。
 
 
