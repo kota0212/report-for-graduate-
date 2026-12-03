@@ -1,5 +1,7 @@
 # AI Context / Machine-readable project index
 
+## 2026-12-02 — status and revision handoff
+- For requests such as 「卒論リポジトリの12/2の状況を確認して」, read [the dated status and revision handoff](docs/thesis-status-2026-12-02.md) first. It separates the current A-2 evidence from the requested seminar-deck outline and the still-open policy proposal. It does not supersede the current approved research plan or analysis.
 ## CURRENT — integrated draft 2 reviews and draft 3 candidate #014 (2026-11-30)
 - [Report 014](docs/a2-draft3-integrated-review-2026-11-30.md): Gemini draft 2 review received and integrated with ChatGPT 011–013; candidate DOCX delivered privately. Maintained A-2 RQ and 3 SRQs / 7 chapters; replaced post-hoc H2/H3 labels with exploratory analytical propositions (working decision, no supervisor approval). Full-window strict sensitivity and original definitions reflected, table/figure cleanup and practical implications. Primary data-version license, existing CLI full rerun, citation appendix and final Mac layout remain open. No final submission.
 
