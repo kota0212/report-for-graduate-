@@ -1,5 +1,8 @@
 # AI Context / Machine-readable project index
 
+## 2026-12-04 — semantic coding pilot 018 (exploratory, not approved plan)
+- [Report 018](docs/a2-dec02-revision-round04-2026-12-04.md): single-AI outcome-masked coding of 123/254 locally comparable text events (74 trials, 54 participants). T1 specific 110, vague 3, no repair request 10; T2 alignment 36, conflict 2, unknown 85; T3 reflected 22, not reflected 9, unknown 92. Specificity similar for E-C (13/14) and E-E (18/20); observable reflection counts differ but missingness/selection are severe. Private coded labels not committed, aggregate join script saved. Independent coder agreement, primary license, CLI rerun, formal research plan and thesis revision remain open.
+
 ## 2026-12-04 — revision research rounds 015–017 (working, not approved plan)
 - [Report 017](docs/a2-dec02-revision-round03-2026-12-04.md), [016](docs/a2-dec02-revision-round02-2026-12-04.md), [015](docs/a2-dec02-revision-round01-2026-12-04.md): independent Gemini and ChatGPT discussion; Gödel original reference mandatory. SRQ1 leave-one-task-out verified; SRQ2 local event and form diagnostics executed in Code Mode. 445 direct events: 372 no detected form issue, 73 issue; all 5 local C-E passed this limited check. 254 text events: observed proposal differences, not semantic coding. Primary version-specific license, semantic coding, independent coder agreement, CLI reruns, formal RQ/policy approval and manuscript revision remain open. No personal records redistributed. These reports are working proposals, not superseding the approved plan.
 
