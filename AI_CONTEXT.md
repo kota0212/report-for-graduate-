@@ -1,5 +1,8 @@
 # AI Context / Machine-readable project index
 
+## 2026-12-04 — revision research rounds 015–017 (working, not approved plan)
+- [Report 017](docs/a2-dec02-revision-round03-2026-12-04.md), [016](docs/a2-dec02-revision-round02-2026-12-04.md), [015](docs/a2-dec02-revision-round01-2026-12-04.md): independent Gemini and ChatGPT discussion; Gödel original reference mandatory. SRQ1 leave-one-task-out verified; SRQ2 local event and form diagnostics executed in Code Mode. 445 direct events: 372 no detected form issue, 73 issue; all 5 local C-E passed this limited check. 254 text events: observed proposal differences, not semantic coding. Primary version-specific license, semantic coding, independent coder agreement, CLI reruns, formal RQ/policy approval and manuscript revision remain open. No personal records redistributed. These reports are working proposals, not superseding the approved plan.
+
 ## 2026-12-02 — status and revision handoff
 - For requests such as 「卒論リポジトリの12/2の状況を確認して」, read [the dated status and revision handoff](docs/thesis-status-2026-12-02.md) first. It separates the current A-2 evidence from the requested seminar-deck outline and the still-open policy proposal. It does not supersede the current approved research plan or analysis.
 ## CURRENT — integrated draft 2 reviews and draft 3 candidate #014 (2026-11-30)
