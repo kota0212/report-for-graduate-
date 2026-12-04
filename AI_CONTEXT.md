@@ -1,5 +1,8 @@
 # AI Context / Machine-readable project index
 
+## 2026-12-04 — Gemini label audit and revision transition proposal 019
+- [Report 019](docs/a2-dec02-revision-round05-2026-12-04.md): Gemini reports direct audit of private label JSON; ChatGPT independently recalculated reported combination counts, all margins match report 018. Neither independent raw-text recoding nor kappa. SAU 20/36; T3 unknown 92/123. Both AIs recommend ending exploratory analysis and moving to manuscript revision; semantic labels supplemental only. Three-layer policy evidence map proposed. Formal RQ/policy/plan approval, primary version license, CLI reruns and Word revision remain open.
+
 ## 2026-12-04 — semantic coding pilot 018 (exploratory, not approved plan)
 - [Report 018](docs/a2-dec02-revision-round04-2026-12-04.md): single-AI outcome-masked coding of 123/254 locally comparable text events (74 trials, 54 participants). T1 specific 110, vague 3, no repair request 10; T2 alignment 36, conflict 2, unknown 85; T3 reflected 22, not reflected 9, unknown 92. Specificity similar for E-C (13/14) and E-E (18/20); observable reflection counts differ but missingness/selection are severe. Private coded labels not committed, aggregate join script saved. Independent coder agreement, primary license, CLI rerun, formal research plan and thesis revision remain open.
 
