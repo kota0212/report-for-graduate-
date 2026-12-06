@@ -1,5 +1,10 @@
 # AI Context / Machine-readable project index
 
+## 2026-12-07 — revision working baseline v1.1
+- User instructed continuation to next phase. [Research plan v1.1](docs/research-plan.md), [methods v1.4](docs/research-design.md), [policy design](docs/a2-policy-design-2026-12-07.md), [tasks](docs/tasks.md), [decision](docs/plan-review.md). Two empirical SRQs (planning / execution), literature as background, seven chapters; central RQ asks for oversight proposal. Exploratory analysis expansion closed for drafting; semantic coding supplemental only. Wording and details are assistant-authored working baseline, not individually approved or supervisor-approved. Word revision, primary license, CLI rerun, citation and final review pending.
+
+---
+
 ## 2026-12-04 — Gemini label audit and revision transition proposal 019
 - [Report 019](docs/a2-dec02-revision-round05-2026-12-04.md): Gemini reports direct audit of private label JSON; ChatGPT independently recalculated reported combination counts, all margins match report 018. Neither independent raw-text recoding nor kappa. SAU 20/36; T3 unknown 92/123. Both AIs recommend ending exploratory analysis and moving to manuscript revision; semantic labels supplemental only. Three-layer policy evidence map proposed. Formal RQ/policy/plan approval, primary version license, CLI reruns and Word revision remain open.
 
