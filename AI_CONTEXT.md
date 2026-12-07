@@ -1,5 +1,10 @@
 # AI Context / Machine-readable project index
 
+## 2026-12-07 — novelty challenge and revision baseline v1.2 (020)
+- [Report 020](docs/a2-novelty-audit-2026-12-07.md): focused counterexample literature check confirms plan quality effects, plan repair, plan/runtime supervision and rule-based verification already exist. Contribution limited to additional state-transition secondary analysis and evidence-linked oversight requirements. Revised SRQ1 focuses on improvement/deterioration and outcome association. [Plan v1.2](docs/research-plan.md), [methods v1.5](docs/research-design.md), [policy v1.1](docs/a2-policy-design-2026-12-07.md). Explicit condition register, version/authorization, revalidation, distinct verifier/human responsibilities; untested. New literature candidates, original Drive archiving and final citation checks pending. No new raw-data analysis, manuscript or individual/supervisor approval.
+
+---
+
 ## 2026-12-07 — revision working baseline v1.1
 - User instructed continuation to next phase. [Research plan v1.1](docs/research-plan.md), [methods v1.4](docs/research-design.md), [policy design](docs/a2-policy-design-2026-12-07.md), [tasks](docs/tasks.md), [decision](docs/plan-review.md). Two empirical SRQs (planning / execution), literature as background, seven chapters; central RQ asks for oversight proposal. Exploratory analysis expansion closed for drafting; semantic coding supplemental only. Wording and details are assistant-authored working baseline, not individually approved or supervisor-approved. Word revision, primary license, CLI rerun, citation and final review pending.
 
